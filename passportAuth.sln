@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "passportAuth", "passportAuth.csproj", "{51631A94-9E2D-8B75-34A7-591FDBB7F464}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{51631A94-9E2D-8B75-34A7-591FDBB7F464}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51631A94-9E2D-8B75-34A7-591FDBB7F464}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51631A94-9E2D-8B75-34A7-591FDBB7F464}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51631A94-9E2D-8B75-34A7-591FDBB7F464}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9B007B50-D099-4BDC-8E99-7082B53BBEA5}
+	EndGlobalSection
+EndGlobal
